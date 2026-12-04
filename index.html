@@ -1,0 +1,701 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Muskan 💚</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&family=Dancing+Script:wght@600;700&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --pista:#dcebd0;
+  --green:#78966b;
+  --dark:#526b49;
+  --cream:#fffdf3;
+  --pink:#f3cbd8;
+  --lav:#ddd3f1;
+}
+
+body{
+  min-height:100vh;
+  font-family:'Poppins',sans-serif;
+  color:var(--dark);
+  background:linear-gradient(135deg,#e5efdb,#fffdf3,#dcebd0);
+  overflow-x:hidden;
+}
+
+.decor{
+  position:fixed;
+  z-index:0;
+  pointer-events:none;
+  opacity:.55;
+  animation:float 5s ease-in-out infinite;
+}
+.d1{top:12%;left:5%;font-size:30px}
+.d2{top:25%;right:6%;font-size:28px;animation-delay:1s}
+.d3{bottom:12%;left:8%;font-size:30px;animation-delay:2s}
+.d4{bottom:20%;right:7%;font-size:27px;animation-delay:1.5s}
+
+@keyframes float{
+  50%{transform:translateY(-18px) rotate(10deg)}
+}
+
+.topbar{
+  position:fixed;
+  top:12px;
+  right:12px;
+  z-index:10;
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+
+.music-btn{
+  border:1px solid #c9dabc;
+  border-radius:25px;
+  background:#fffdf3;
+  color:#718e63;
+  padding:9px 13px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.volume{width:65px;accent-color:#78966b}
+
+.container{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:70px 14px 90px;
+  position:relative;
+  z-index:1;
+}
+
+.page{
+  display:none;
+  width:100%;
+  max-width:720px;
+  min-height:570px;
+  padding:40px 22px;
+  background:rgba(255,253,243,.94);
+  border:2px solid #d5e5c9;
+  border-radius:30px;
+  box-shadow:0 15px 45px #647e5522;
+  text-align:center;
+  animation:appear .6s ease;
+}
+
+.page.active{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+
+@keyframes appear{
+  from{opacity:0;transform:translateY(18px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+h1{
+  font-family:'Pacifico',cursive;
+  font-size:clamp(34px,8vw,55px);
+  color:#78966b;
+  margin:15px 0;
+}
+
+h2{
+  font-family:'Dancing Script',cursive;
+  font-size:clamp(32px,7vw,45px);
+  color:#78966b;
+  margin:12px 0 20px;
+}
+
+p{
+  font-size:15px;
+  line-height:1.9;
+  margin:9px auto;
+  max-width:590px;
+}
+
+.eyebrow{
+  letter-spacing:3px;
+  font-size:11px;
+  font-weight:600;
+  color:#9aab83;
+}
+
+.heart{
+  font-size:65px;
+  color:#e5a9c0;
+  animation:beat 1.3s infinite;
+}
+@keyframes beat{50%{transform:scale(1.17)}}
+
+.flower{
+  font-size:42px;
+  margin:12px;
+  animation:float 3s infinite;
+}
+
+.script{
+  font-family:'Dancing Script',cursive;
+  font-size:27px;
+  color:#78966b;
+  line-height:1.7;
+}
+
+.card{
+  background:#edf4e5;
+  border:1px solid #d5e5c9;
+  border-radius:22px;
+  padding:22px;
+  margin:12px auto;
+  width:100%;
+  max-width:570px;
+}
+
+.btn{
+  background:#91ad80;
+  color:white;
+  border:0;
+  border-radius:30px;
+  padding:12px 24px;
+  font-family:'Poppins',sans-serif;
+  font-weight:600;
+  cursor:pointer;
+  margin:8px;
+  transition:.3s;
+  box-shadow:0 5px 15px #78966b30;
+}
+.btn:hover{background:#718e63;transform:translateY(-3px)}
+
+.navigation{
+  position:fixed;
+  bottom:14px;
+  left:0;
+  width:100%;
+  z-index:10;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+}
+#pageNumber{font-size:13px;font-weight:600;color:#718e63}
+
+/* CAKE */
+.cake{
+  position:relative;
+  width:220px;
+  height:190px;
+  margin:30px auto;
+}
+.cake-base{
+  position:absolute;
+  bottom:10px;
+  left:10px;
+  width:200px;
+  height:65px;
+  background:#c5d9b5;
+  border-radius:10px 10px 22px 22px;
+  box-shadow:inset 0 -8px #9eb78c;
+}
+.cake-middle{
+  position:absolute;
+  bottom:70px;
+  left:25px;
+  width:170px;
+  height:55px;
+  background:#e9c9d5;
+  border-radius:10px 10px 0 0;
+}
+.cake-top{
+  position:absolute;
+  bottom:115px;
+  left:25px;
+  width:170px;
+  height:30px;
+  background:#fff9ed;
+  border:3px solid #e9c9d5;
+  border-radius:50%;
+  z-index:2;
+}
+.candle{
+  position:absolute;
+  bottom:143px;
+  left:104px;
+  width:13px;
+  height:43px;
+  background:repeating-linear-gradient(45deg,#fff 0 6px,#a9c69a 6px 12px);
+  border-radius:5px;
+  z-index:3;
+}
+.flame{
+  position:absolute;
+  bottom:183px;
+  left:101px;
+  width:19px;
+  height:25px;
+  background:#ffd36f;
+  border-radius:50% 50% 50% 0;
+  transform:rotate(45deg);
+  animation:flicker .5s infinite alternate;
+  z-index:4;
+}
+@keyframes flicker{to{transform:rotate(40deg) scale(.8)}}
+.cake.off .flame{display:none}
+
+/* LETTER */
+.letter{
+  background:#fffefa;
+  border:2px solid #d9e6ce;
+  outline:1px solid #e5eedb;
+  outline-offset:-8px;
+  border-radius:14px;
+  padding:25px 20px;
+  width:100%;
+  max-width:580px;
+  text-align:left;
+  box-shadow:0 10px 25px #728e5b18;
+}
+.letter p{font-size:14px;line-height:1.9}
+.letter .dear{
+  font-family:'Dancing Script',cursive;
+  font-size:25px;
+  color:#78966b;
+}
+
+/* NAME ART */
+.name-art{
+  font-family:'Dancing Script',cursive;
+  color:#78966b;
+  font-size:clamp(20px,5vw,30px);
+  line-height:1.7;
+  font-weight:700;
+  white-space:pre-line;
+  letter-spacing:2px;
+}
+
+/* URDU POEM */
+.urdu{
+  font-family:'Noto Nastaliq Urdu',serif;
+  font-size:19px;
+  line-height:2.6;
+  direction:rtl;
+  text-align:center;
+  color:#617c54;
+  width:100%;
+}
+.poem{
+  background:#f0f5e9;
+  border:1px solid #d5e5c9;
+  border-radius:20px;
+  padding:18px;
+  width:100%;
+  max-width:590px;
+}
+
+/* CONFETTI */
+#confetti{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:20;
+  overflow:hidden;
+}
+.piece{
+  position:absolute;
+  top:-15px;
+  width:8px;
+  height:12px;
+  animation:fall 4s linear forwards;
+}
+@keyframes fall{
+  to{transform:translateY(110vh) rotate(700deg);opacity:0}
+}
+
+@media(max-width:430px){
+  .page{padding:35px 15px;min-height:560px}
+  p{font-size:14px}
+  .volume{width:48px}
+  .topbar{gap:4px}
+}
+</style>
+</head>
+
+<body>
+
+<div id="confetti"></div>
+<div class="decor d1">🌸</div>
+<div class="decor d2">🌿</div>
+<div class="decor d3">💚</div>
+<div class="decor d4">🌼</div>
+
+<div class="topbar">
+  <button class="music-btn" id="musicBtn" onclick="toggleMusic()">♫ Music Off</button>
+  <input class="volume" id="volume" type="range" min="0" max="1" step=".05" value=".8">
+</div>
+
+<div class="container">
+
+<!-- PAGE 1 -->
+<section class="page active">
+  <div class="eyebrow">A SPECIAL CELEBRATION</div>
+  <div class="heart">♥</div>
+  <h1>Happy Birthday<br>Muskan!</h1>
+  <div class="flower">🌷 🎀 🌷</div>
+  <p>Today is all about you, my sweetest Friend!</p>
+  <p class="script">A little birthday surprise made with love 💚</p>
+  <button class="btn" onclick="nextPage()">Let's Celebrate ✨</button>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+  <div class="eyebrow">YOUR SPECIAL DAY</div>
+  <h2>Happy Birthday, My Love!</h2>
+  <div class="card">
+    <p class="script">
+      Happy birthday Muskan my love wish you a very very very very very very very very very very very very
+    </p>
+    <p style="font-size:24px;line-height:2">
+      🥳🎁🥳🥳🎁🎁🎁🎈🎈🎊🎊🎂🎊🎂🎈💐❤️💐🎈🎂🎂🥳🎉🎂🎈🎉🎉🎇🎇🎁🎉🎉
+    </p>
+    <h2> Happy Birthday! 🎂</h2>
+    <p style="font-size:25px;line-height:1.8">
+      🎈🎈🎈🎈🎈🎂🎂🎂🎂🎂🎂🎂🎂🎈🎈🎈🎂🎂🎂🎈
+    </p>
+  </div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page">
+  <div class="eyebrow">A LITTLE BIRTHDAY TREAT</div>
+  <h2>Birthday Cake for Muskan</h2>
+  <p class="script">Make a beautiful wish, My crime partner!</p>
+  <div class="cake" id="cake">
+    <div class="flame"></div>
+    <div class="candle"></div>
+    <div class="cake-top"></div>
+    <div class="cake-middle"></div>
+    <div class="cake-base"></div>
+  </div>
+  <button class="btn" onclick="blowCandle()">Blow the Candle 🕯️</button>
+  <p id="cakeMessage">May you always stay happy and blessed! 💚</p>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page">
+  <div class="eyebrow">A MESSAGE FROM MY HEART</div>
+  <h2>For My Cutest Friend!</h2>
+  <div class="letter">
+    <p class="dear">My dearest Muskan, 💚</p>
+
+    <p>You may live a peaceful life. You are the greatest person 😍❤️❣️ in my life.</p>
+
+    <p>I love you sooooooooooooooooooooooo muchhhhhhhhhhhhh 🫀🥹</p>
+
+    <p>You are my cutest little sister 😍💗🥰💞❤️. You are very special to meee.</p>
+
+    <p>I really love you 💝😘 and misss you.</p>
+
+    <p>You are my crime partner 😍💕 and always be my partner. Don't forget it! 🫀🥹</p>
+
+    <p>You are special 😊😁💝</p>
+
+    <p class="script" style="text-align:center">
+      I LOVE YOU SO MUCH! 💗
+    </p>
+  </div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page">
+  <div class="eyebrow">A LITTLE PRAYER</div>
+  <h2>My Dua for You</h2>
+  <div class="card">
+    <p class="script">You are a beautiful blessing in my life.</p>
+    <p>Aj apka birthday h. Aap mere liye is duniya mein bheji gayi aik bohat pyari blessing ho.</p>
+    <p>Main Allah ka bohat shukriya ada karti hoon ke Us ne mujhe tum jaisi pyari sister di.</p>
+    <p>Jannat mein bhi dost saath hotay hain. Hum wahan bhi saath honge, Inshallah. 🥰😘💞</p>
+    <div class="flower">🤲 🌷 💚</div>
+    <p class="script">May Allah always keep you happy and safe. Ameen!</p>
+  </div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page">
+  <div class="eyebrow">YOUR NAME IS MY FAVOURITE</div>
+  <h2>Muskan, I Love You! Ma abhi apky pass nai aa saktii but ap k pass hi ho abhi b kyun ap or m Dil SE jury h</h2>
+  <div class="card">
+    <div class="name-art">M   U   S   K   A   N
+I LOVE YOU ❤️
+
+M   U   S   K   A   N
+I LOVE YOU 💗
+
+M   U   S   K   A   N
+I LOVE YOU ❤️
+
+M   U   S   K   A   N
+I LOVE YOU 💗
+
+M   U   S   K   A   N
+I LOVE YOU ❤️</div>
+  </div>
+  <div class="flower">🌸 💚 🌸</div>
+</section>
+
+<!-- PAGE 7 -->
+<section class="page">
+  <div class="eyebrow">A LITTLE MORE LOVE</div>
+  <h2>For You, Muskan</h2>
+  <div class="card">
+    <div class="name-art" style="font-size:21px">
+M U S K A N ❤️
+I LOVE YOU 💗
+
+M U S K A N ❤️
+I LOVE YOU 💗
+
+M U S K A N ❤️
+I LOVE YOU 💗
+
+M U S K A N ❤️
+I LOVE YOU 💗
+
+M U S K A N ❤️
+I LOVE YOU 💗
+
+M U S K A N ❤️
+I LOVE YOU 💗
+
+M U S K A N ❤️
+I LOVE YOU 💗
+    </div>
+  </div>
+  <p class="script">My cutest Bond forever! 🥰</p>
+</section>
+
+<!-- PAGE 8 -->
+<section class="page">
+  <div class="eyebrow">A BIRTHDAY GHAZAL</div>
+  <h2>مسکان کے نام 🌸</h2>
+  <div class="poem">
+    <div class="urdu">
+      تیرے چہرے پہ ہمیشہ مسکراہٹ رہے،<br>
+      تیری آنکھوں میں خوشیوں کی چمک برقرار رہے۔<br><br>
+
+      تیری زندگی میں کبھی غم کا سایہ نہ آئے،<br>
+      ہر نیا دن تیرے لیے خوشیوں کے پھول لائے۔<br><br>
+
+      تیری ہر آرزو کو تعبیر ملے،<br>
+      تیرے ہر خواب کو خوبصورت تقدیر ملے۔<br><br>
+
+      چاند تارے بھی تیری خوشیوں کی دعا کریں،<br>
+      تیرے نصیب کے راستے ہمیشہ روشن رہیں۔<br><br>
+
+      خدا کرے تیری دنیا حسین ہوتی رہے،<br>
+      ہر سالگرہ تیری پہلے سے بہترین ہوتی رہے۔
+    </div>
+  </div>
+  <p class="script">سالگرہ مبارک ہو مسکان! 💚</p>
+  <p class="script"> This gazhal is wrritten by Maryam!</p>
+</section>
+
+<!-- PAGE 9 -->
+<section class="page">
+  <div class="eyebrow">ONE LAST PRAYER</div>
+  <h2>Stay Blessed, Muskan</h2>
+  <div class="flower">🌷</div>
+  <div class="card">
+    <p class="urdu">
+      اللہ تمہیں ہمیشہ خوش و آباد رکھے۔<br>
+      تمہاری زندگی خوشیوں سے بھری رہے۔<br>
+      تمہارے ہر خواب کو تعبیر ملے۔<br>
+      آمین! 🤲🌷
+    </p>
+  </div>
+  <p class="script">You deserve all the happiness in the world! 💗</p>
+  <button class="btn" onclick="celebrate()">One More Surprise 🎁</button>
+</section>
+
+<!-- PAGE 10 -->
+<section class="page">
+  <div class="eyebrow">WITH ALL MY LOVE</div>
+  <div class="heart">♥</div>
+  <h1>Happy Birthday<br>Muskan!</h1>
+  <div class="flower">🌸 🌷 🌸</div>
+  <p class="script">You will always be my cutest Best Friend!</p>
+  <p>May Allah bless you with a peaceful, beautiful and happy life.</p>
+  <div class="card">
+    <p class="script">I love you sooooooooo much! 🫀🥹💗</p>
+    <p style="font-size:25px">❤️ 💚 💗 💐 🎂 🎁</p>
+  </div>
+  <div class="script">From your loving Friend,<br>Maryam Amanat 💗</div>
+</section>
+
+</div>
+
+<div class="navigation">
+  <button class="btn" onclick="changePage(-1)">← Back</button>
+  <span id="pageNumber">1 / 10</span>
+  <button class="btn" onclick="changePage(1)">Next →</button>
+</div>
+
+<script>
+let currentPage=0;
+const pages=document.querySelectorAll(".page");
+
+function changePage(direction){
+  if(currentPage+direction<0 || currentPage+direction>=pages.length)return;
+
+  pages[currentPage].classList.remove("active");
+  currentPage+=direction;
+  pages[currentPage].classList.add("active");
+
+  document.getElementById("pageNumber").textContent=
+    (currentPage+1)+" / "+pages.length;
+
+  clickSound();
+
+  if(currentPage===0 || currentPage===9)confetti();
+}
+
+function nextPage(){changePage(1)}
+
+function blowCandle(){
+  document.getElementById("cake").classList.add("off");
+  document.getElementById("cakeMessage").textContent=
+    "Your wish is on its way! May Allah bless you! 💚";
+  confetti();
+  clickSound();
+}
+
+function celebrate(){
+  confetti();
+  clickSound();
+}
+
+/* CONFETTI */
+function confetti(){
+  const box=document.getElementById("confetti");
+  const colors=["#91ad80","#f0c5d5","#d9c9f2","#c8e9f8","#f5d18a"];
+
+  for(let i=0;i<65;i++){
+    const piece=document.createElement("div");
+    piece.className="piece";
+    piece.style.left=Math.random()*100+"%";
+    piece.style.background=colors[Math.floor(Math.random()*colors.length)];
+    piece.style.animationDelay=Math.random()*1.5+"s";
+    box.appendChild(piece);
+    setTimeout(()=>piece.remove(),5500);
+  }
+}
+
+/* BUTTON SOUND */
+let audioContext;
+
+function getAudio(){
+  audioContext=audioContext ||
+    new (window.AudioContext||window.webkitAudioContext)();
+
+  if(audioContext.state==="suspended")audioContext.resume();
+  return audioContext;
+}
+
+function clickSound(){
+  try{
+    const ctx=getAudio();
+    const osc=ctx.createOscillator();
+    const gain=ctx.createGain();
+
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+
+    osc.frequency.value=650;
+    gain.gain.setValueAtTime(.10,ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.13);
+
+    osc.start();
+    osc.stop(ctx.currentTime+.13);
+  }catch(e){}
+}
+
+/* BIRTHDAY-STYLE INSTRUMENTAL */
+let musicPlaying=false;
+let musicTimer;
+let noteIndex=0;
+let volume=.8;
+
+document.getElementById("volume").addEventListener("input",e=>{
+  volume=Number(e.target.value);
+});
+
+const melody=[
+  392,392,440,392,523,494,
+  392,392,440,392,587,523,
+  392,392,784,659,523,494,440,
+  698,698,659,523,587,523
+];
+
+function playNote(){
+  if(!musicPlaying)return;
+
+  try{
+    const ctx=getAudio();
+    const osc=ctx.createOscillator();
+    const gain=ctx.createGain();
+
+    osc.type="sine";
+    osc.frequency.value=melody[noteIndex];
+
+    gain.gain.setValueAtTime(volume*.18,ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.38);
+
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+
+    osc.start();
+    osc.stop(ctx.currentTime+.4);
+
+    noteIndex=(noteIndex+1)%melody.length;
+  }catch(e){}
+}
+
+function toggleMusic(){
+  clickSound();
+  musicPlaying=!musicPlaying;
+
+  const button=document.getElementById("musicBtn");
+
+  if(musicPlaying){
+    button.textContent="♫ Music On";
+    playNote();
+    musicTimer=setInterval(playNote,420);
+  }else{
+    button.textContent="♫ Music Off";
+    clearInterval(musicTimer);
+  }
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
